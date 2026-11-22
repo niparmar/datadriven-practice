@@ -1,4 +1,4 @@
-# Against the Grain
+# Against the Grain. Think of the problem as a mathematician. It's the transpose of a matrix
 
 *Turn the grid on its side and let every column stand up as a row.*
 
