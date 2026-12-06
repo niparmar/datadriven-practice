@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/still_timber), committed h
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Medium | 2026-11-15 |
 | [The Priority Queue](./practice/python/the-priority-queue) | Python | Medium | 2026-11-06 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Medium | 2026-10-31 |
-| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Easy | 2026-10-29 |
+| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-29 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-27 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-27 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-27 |
