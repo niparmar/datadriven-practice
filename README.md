@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/still_timber), committed h
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-22 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-15 |
 | [The Priority Queue](./practice/python/the-priority-queue) | Python | Medium | 2026-11-06 |
-| [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-31 |
+| [On the Clock](./practice/python/on-the-clock) | Python | Hard | 2026-10-31 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-29 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-27 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-27 |
