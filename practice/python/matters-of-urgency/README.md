@@ -1,8 +1,8 @@
-# The Priority Queue
+# Matters of Urgency
 
-*When two things tie, something has to break the deadlock.*
+*Your support ticket lost a tiebreaker*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_priority_queue)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/matters_of_urgency)
 
 ## How it went
 
