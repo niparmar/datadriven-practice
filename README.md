@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/still_timber), committed h
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-12-27 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-22 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-15 |
 | [Matters of Urgency](./practice/python/matters-of-urgency) | Python | Medium | 2026-11-06 |
